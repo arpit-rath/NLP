@@ -1,0 +1,94 @@
+===== Bag of Words | test set: All apps =====
+              precision    recall  f1-score   support
+
+    Negative     0.7366    0.7029    0.7194      2292
+     Neutral     0.3055    0.4458    0.3626       904
+    Positive     0.8208    0.7134    0.7633      2369
+
+    accuracy                         0.6656      5565
+   macro avg     0.6210    0.6207    0.6151      5565
+weighted avg     0.7024    0.6656    0.6801      5565
+
+
+===== TF-IDF | test set: All apps =====
+              precision    recall  f1-score   support
+
+    Negative     0.7487    0.6798    0.7126      2292
+     Neutral     0.3086    0.5376    0.3921       904
+    Positive     0.8507    0.6855    0.7592      2369
+
+    accuracy                         0.6591      5565
+   macro avg     0.6360    0.6343    0.6213      5565
+weighted avg     0.7206    0.6591    0.6804      5565
+
+
+===== Naive Bayes (Bernoulli) | test set: All apps =====
+              precision    recall  f1-score   support
+
+    Negative     0.7620    0.6636    0.7094      2292
+     Neutral     0.3276    0.3142    0.3207       904
+    Positive     0.7239    0.8257    0.7714      2369
+
+    accuracy                         0.6758      5565
+   macro avg     0.6045    0.6011    0.6005      5565
+weighted avg     0.6752    0.6758    0.6727      5565
+
+
+===== Majority vote | test set: All apps =====
+              precision    recall  f1-score   support
+
+    Negative     0.7422    0.7046    0.7229      2292
+     Neutral     0.3091    0.4414    0.3636       904
+    Positive     0.8165    0.7231    0.7670      2369
+
+    accuracy                         0.6697      5565
+   macro avg     0.6226    0.6230    0.6178      5565
+weighted avg     0.7035    0.6697    0.6833      5565
+
+
+===== Bag of Words | test set: Moctale =====
+              precision    recall  f1-score   support
+
+    Negative     0.2368    0.5294    0.3273        17
+     Neutral     0.1538    0.5714    0.2424         7
+    Positive     0.9898    0.9153    0.9511       531
+
+    accuracy                         0.8991       555
+   macro avg     0.4602    0.6720    0.5069       555
+weighted avg     0.9562    0.8991    0.9230       555
+
+
+===== TF-IDF | test set: Moctale =====
+              precision    recall  f1-score   support
+
+    Negative     0.2941    0.5882    0.3922        17
+     Neutral     0.1600    0.5714    0.2500         7
+    Positive     0.9919    0.9266    0.9581       531
+
+    accuracy                         0.9117       555
+   macro avg     0.4820    0.6954    0.5334       555
+weighted avg     0.9601    0.9117    0.9319       555
+
+
+===== Naive Bayes (Bernoulli) | test set: Moctale =====
+              precision    recall  f1-score   support
+
+    Negative     0.4615    0.3529    0.4000        17
+     Neutral     0.2308    0.4286    0.3000         7
+    Positive     0.9830    0.9793    0.9811       531
+
+    accuracy                         0.9532       555
+   macro avg     0.5584    0.5869    0.5604       555
+weighted avg     0.9575    0.9532    0.9547       555
+
+
+===== Majority vote | test set: Moctale =====
+              precision    recall  f1-score   support
+
+    Negative     0.2647    0.5294    0.3529        17
+     Neutral     0.1739    0.5714    0.2667         7
+    Positive     0.9900    0.9284    0.9582       531
+
+    accuracy                         0.9117       555
+   macro avg     0.4762    0.6764    0.5259       555
+weighted avg     0.9575    0.9117    0.9309       555

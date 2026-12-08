@@ -1,0 +1,46 @@
+class,rank,word,score
+Negative,1,worst,2.639
+Negative,2,useless,2.119
+Negative,3,refund,2.052
+Negative,4,waste,1.982
+Negative,5,cant even,1.87
+Negative,6,garbage,1.839
+Negative,7,waste time,1.826
+Negative,8,horrible,1.763
+Negative,9,pathetic,1.712
+Negative,10,worst ever,1.703
+Negative,11,unusable,1.695
+Negative,12,scam,1.69
+Negative,13,terrible,1.618
+Negative,14,enrage,1.616
+Negative,15,enrage face,1.616
+Neutral,1,slow laggy,1.118
+Neutral,2,trakt sync,1.085
+Neutral,3,not much,1.081
+Neutral,4,section tv,1.076
+Neutral,5,really slow,1.062
+Neutral,6,show dont,1.061
+Neutral,7,doesnt appear,1.061
+Neutral,8,nic,1.059
+Neutral,9,freeze,1.056
+Neutral,10,freeze lot,1.053
+Neutral,11,presto,1.036
+Neutral,12,slow,1.006
+Neutral,13,take much,1.002
+Neutral,14,buggy,0.997
+Neutral,15,cant edit,0.994
+Positive,1,best movie,3.153
+Positive,2,culture,3.009
+Positive,3,moc,2.863
+Positive,4,best,2.666
+Positive,5,lover,2.542
+Positive,6,pop culture,2.513
+Positive,7,movie lover,2.27
+Positive,8,men culture,2.245
+Positive,9,pj,2.237
+Positive,10,best review,2.203
+Positive,11,men,2.197
+Positive,12,heart,2.173
+Positive,13,movie review,2.169
+Positive,14,badal,2.157
+Positive,15,red heart,2.14

@@ -1,0 +1,229 @@
+{
+  "trained_on": "2026-12-08 08:43",
+  "data_file": "data/raw_playstore_reviews.csv",
+  "scikit_learn_version": "1.7.2",
+  "cleaning_steps": {
+    "Raw reviews": 37101,
+    "After removing empty reviews": 37100,
+    "After removing duplicate review IDs": 37100,
+    "After removing non-Latin-script reviews": 36504,
+    "After removing reviews with no words left": 36464,
+    "After removing duplicate texts": 27825
+  },
+  "reviews_by_app_and_sentiment": {
+    "BookMyShow": {
+      "Negative": 1909,
+      "Neutral": 432,
+      "Positive": 586
+    },
+    "IMDb": {
+      "Negative": 2710,
+      "Neutral": 1193,
+      "Positive": 1931
+    },
+    "JustWatch": {
+      "Negative": 1796,
+      "Neutral": 605,
+      "Positive": 1912
+    },
+    "Letterboxd": {
+      "Negative": 2290,
+      "Neutral": 824,
+      "Positive": 2115
+    },
+    "Moctale": {
+      "Negative": 86,
+      "Neutral": 33,
+      "Positive": 2653
+    },
+    "TV Time": {
+      "Negative": 2671,
+      "Neutral": 1430,
+      "Positive": 2649
+    }
+  },
+  "class_counts": {
+    "Negative": 11462,
+    "Neutral": 4517,
+    "Positive": 11846
+  },
+  "train_size": 22260,
+  "test_size": 5565,
+  "moctale_test_size": 555,
+  "models": {
+    "Bag of Words": {
+      "file": "bow_multinomial_nb.joblib",
+      "params": {
+        "clf__alpha": 1.0,
+        "vectorizer__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "class_weighting": "balanced",
+      "cv_macro_f1": 0.6225,
+      "test_all_apps": {
+        "n_reviews": 5565.0,
+        "accuracy": 0.6656,
+        "macro_precision": 0.621,
+        "macro_recall": 0.6207,
+        "macro_f1": 0.6151,
+        "weighted_f1": 0.6801,
+        "negative_precision": 0.7366,
+        "negative_recall": 0.7029,
+        "negative_f1": 0.7194,
+        "neutral_precision": 0.3055,
+        "neutral_recall": 0.4458,
+        "neutral_f1": 0.3626,
+        "positive_precision": 0.8208,
+        "positive_recall": 0.7134,
+        "positive_f1": 0.7633
+      },
+      "test_moctale": {
+        "n_reviews": 555.0,
+        "accuracy": 0.8991,
+        "macro_precision": 0.4602,
+        "macro_recall": 0.672,
+        "macro_f1": 0.5069,
+        "weighted_f1": 0.923,
+        "negative_precision": 0.2368,
+        "negative_recall": 0.5294,
+        "negative_f1": 0.3273,
+        "neutral_precision": 0.1538,
+        "neutral_recall": 0.5714,
+        "neutral_f1": 0.2424,
+        "positive_precision": 0.9898,
+        "positive_recall": 0.9153,
+        "positive_f1": 0.9511
+      }
+    },
+    "TF-IDF": {
+      "file": "tfidf_multinomial_nb.joblib",
+      "params": {
+        "clf__alpha": 2.0,
+        "vectorizer__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "class_weighting": "balanced",
+      "cv_macro_f1": 0.6228,
+      "test_all_apps": {
+        "n_reviews": 5565.0,
+        "accuracy": 0.6591,
+        "macro_precision": 0.636,
+        "macro_recall": 0.6343,
+        "macro_f1": 0.6213,
+        "weighted_f1": 0.6804,
+        "negative_precision": 0.7487,
+        "negative_recall": 0.6798,
+        "negative_f1": 0.7126,
+        "neutral_precision": 0.3086,
+        "neutral_recall": 0.5376,
+        "neutral_f1": 0.3921,
+        "positive_precision": 0.8507,
+        "positive_recall": 0.6855,
+        "positive_f1": 0.7592
+      },
+      "test_moctale": {
+        "n_reviews": 555.0,
+        "accuracy": 0.9117,
+        "macro_precision": 0.482,
+        "macro_recall": 0.6954,
+        "macro_f1": 0.5334,
+        "weighted_f1": 0.9319,
+        "negative_precision": 0.2941,
+        "negative_recall": 0.5882,
+        "negative_f1": 0.3922,
+        "neutral_precision": 0.16,
+        "neutral_recall": 0.5714,
+        "neutral_f1": 0.25,
+        "positive_precision": 0.9919,
+        "positive_recall": 0.9266,
+        "positive_f1": 0.9581
+      }
+    },
+    "Naive Bayes (Bernoulli)": {
+      "file": "bernoulli_nb.joblib",
+      "params": {
+        "clf__alpha": 0.5,
+        "vectorizer__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "class_weighting": "balanced",
+      "cv_macro_f1": 0.603,
+      "test_all_apps": {
+        "n_reviews": 5565.0,
+        "accuracy": 0.6758,
+        "macro_precision": 0.6045,
+        "macro_recall": 0.6011,
+        "macro_f1": 0.6005,
+        "weighted_f1": 0.6727,
+        "negative_precision": 0.762,
+        "negative_recall": 0.6636,
+        "negative_f1": 0.7094,
+        "neutral_precision": 0.3276,
+        "neutral_recall": 0.3142,
+        "neutral_f1": 0.3207,
+        "positive_precision": 0.7239,
+        "positive_recall": 0.8257,
+        "positive_f1": 0.7714
+      },
+      "test_moctale": {
+        "n_reviews": 555.0,
+        "accuracy": 0.9532,
+        "macro_precision": 0.5584,
+        "macro_recall": 0.5869,
+        "macro_f1": 0.5604,
+        "weighted_f1": 0.9547,
+        "negative_precision": 0.4615,
+        "negative_recall": 0.3529,
+        "negative_f1": 0.4,
+        "neutral_precision": 0.2308,
+        "neutral_recall": 0.4286,
+        "neutral_f1": 0.3,
+        "positive_precision": 0.983,
+        "positive_recall": 0.9793,
+        "positive_f1": 0.9811
+      }
+    }
+  },
+  "majority_vote": {
+    "test_all_apps": {
+      "n_reviews": 5565.0,
+      "accuracy": 0.6697,
+      "macro_precision": 0.6226,
+      "macro_recall": 0.623,
+      "macro_f1": 0.6178,
+      "weighted_f1": 0.6833,
+      "negative_precision": 0.7422,
+      "negative_recall": 0.7046,
+      "negative_f1": 0.7229,
+      "neutral_precision": 0.3091,
+      "neutral_recall": 0.4414,
+      "neutral_f1": 0.3636,
+      "positive_precision": 0.8165,
+      "positive_recall": 0.7231,
+      "positive_f1": 0.767
+    },
+    "test_moctale": {
+      "n_reviews": 555.0,
+      "accuracy": 0.9117,
+      "macro_precision": 0.4762,
+      "macro_recall": 0.6764,
+      "macro_f1": 0.5259,
+      "weighted_f1": 0.9309,
+      "negative_precision": 0.2647,
+      "negative_recall": 0.5294,
+      "negative_f1": 0.3529,
+      "neutral_precision": 0.1739,
+      "neutral_recall": 0.5714,
+      "neutral_f1": 0.2667,
+      "positive_precision": 0.99,
+      "positive_recall": 0.9284,
+      "positive_f1": 0.9582
+    }
+  }
+}
